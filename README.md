@@ -44,7 +44,7 @@ Independently developed software project. Source code is available for review.
 
 For business inquiries:
 
-**Email:** zhакуarber83@gmail.com
+**Email:** zhакuarber83@gmail.com
 
 ---
 
